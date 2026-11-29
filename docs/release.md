@@ -107,9 +107,9 @@ gh release view <version>
 - 審査は通常数時間〜数日
 - 公開後、ユーザーの Chrome は数時間ごとの自動更新チェックで新バージョンに切り替わる（`chrome://extensions` の「更新」で即時反映も可能）
 
-### 3. Firefox（公開している場合のみ）
+### 3. Firefox 版は提出しない
 
-`dist-firefox-v2/` を同様に zip して [AMO（addons.mozilla.org）](https://addons.mozilla.org/developers/) へ提出する。
+Firefox 版（`yarn build` が作る `dist-firefox-v2/`）は [AMO（addons.mozilla.org）](https://addons.mozilla.org/developers/) へ提出せず、Firefox での確認も行わない。リリースの報告でも、未確認の範囲や残りの作業に挙げない。
 
 ### 4. 後片付け（任意・エージェントに依頼可）
 

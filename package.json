@@ -35,7 +35,7 @@
     "react-dom": "19.3.1",
     "react-is": "19.3.1",
     "react-redux": "^9.3.1",
-    "recharts": "^3.11.0",
+    "recharts": "^3.11.1",
     "rxjs": "^7.8.2",
     "webextension-polyfill": "^0.12.0"
   },
@@ -59,15 +59,15 @@
     "jsdom": "^31.0.1",
     "nano-staged": "^1.0.2",
     "npm-run-all2": "^9.1.0",
-    "oxlint": "^1.94.0",
+    "oxlint": "^1.95.0",
     "postcss": "^8.5.31",
     "prettier": "^3.10.1",
     "rimraf": "^6.1.4",
     "simple-git-hooks": "^2.14.0",
     "tailwindcss": "^4.3.3",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8",
-    "vitest": "^5.1.1"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   },
   "simple-git-hooks": {
     "pre-commit": "./node_modules/.bin/nano-staged"
